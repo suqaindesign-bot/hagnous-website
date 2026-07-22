@@ -1,0 +1,81 @@
+:root {
+  /* ===========================
+     COLORS
+  =========================== */
+
+  --color-primary: #0f172a;
+  --color-secondary: #0f766e;
+  --color-accent: #f59e0b;
+
+  --color-background: #f8fafc;
+  --color-surface: #ffffff;
+
+  --color-text-primary: #1e293b;
+  --color-text-secondary: #64748b;
+
+  --color-border: #e2e8f0;
+
+  --color-success: #22c55e;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+
+  /* ===========================
+     FONTS
+  =========================== */
+
+  --font-heading: var(--font-plus-jakarta);
+  --font-body: var(--font-inter);
+
+  /* ===========================
+     CONTAINER
+  =========================== */
+
+  --container-width: 1280px;
+
+  /* ===========================
+     BORDER RADIUS
+  =========================== */
+
+  --radius-sm: 10px;
+  --radius-md: 14px;
+  --radius-lg: 20px;
+  --radius-xl: 32px;
+
+  /* ===========================
+     SPACING
+  =========================== */
+
+  --space-xs: 8px;
+  --space-sm: 16px;
+  --space-md: 24px;
+  --space-lg: 32px;
+  --space-xl: 48px;
+  --space-2xl: 64px;
+  --space-3xl: 96px;
+  --space-4xl: 120px;
+
+  /* ===========================
+     SHADOWS
+  =========================== */
+
+  --shadow-sm: 0 4px 12px rgba(15, 23, 42, 0.05);
+  --shadow-md: 0 8px 24px rgba(15, 23, 42, 0.08);
+  --shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.12);
+
+  /* ===========================
+     TRANSITIONS
+  =========================== */
+
+  --transition-fast: 0.2s ease;
+  --transition-normal: 0.35s ease;
+  --transition-slow: 0.5s ease;
+
+  /* ===========================
+     Z INDEX
+  =========================== */
+
+  --z-navbar: 100;
+  --z-dropdown: 200;
+  --z-modal: 500;
+  --z-loader: 999;
+}

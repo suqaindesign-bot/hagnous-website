@@ -1,0 +1,33 @@
+export const categoryIcons: Record<string, string> = {
+  all: "✨",
+
+  "acne-care": "🧴",
+  "skin-lightening": "🌟",
+  "hair-care": "💇",
+  "face-wash": "🫧",
+
+  moisturizers: "💧",
+  serum: "🧪",
+  sunscreen: "☀️",
+  cleanser: "🧼",
+  lotion: "🧴",
+  shampoo: "🧴",
+  soap: "🫧",
+  cream: "🧴",
+  gel: "🧬",
+  tablet: "💊",
+  capsule: "💊",
+  powder: "🥣",
+  oil: "🫙",
+  mask: "😷",
+  toner: "💦",
+  scrub: "✨",
+
+  "face-pack": "🎭",
+  "body-care": "🛁",
+  "baby-care": "👶",
+  "anti-aging": "⏳",
+  pigmentation: "🎨",
+  "fungal-care": "🛡️",
+  antibacterial: "🧫",
+};

@@ -1,0 +1,42 @@
+/* ==========================================
+   CONTAINER
+========================================== */
+
+.container {
+  width: min(var(--container-width), calc(100% - 48px));
+  margin-inline: auto;
+}
+
+/* ==========================================
+   SECTION
+========================================== */
+
+.section {
+  padding: var(--space-4xl) 0;
+}
+
+/* ==========================================
+   TEXT HELPERS
+========================================== */
+
+.text-center {
+  text-align: center;
+}
+
+.text-primary {
+  color: var(--color-primary);
+}
+
+.text-secondary {
+  color: var(--color-text-secondary);
+}
+
+/* ==========================================
+   FLEX
+========================================== */
+
+.flex-center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
