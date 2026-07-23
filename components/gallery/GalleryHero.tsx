@@ -50,7 +50,7 @@ const reveal = (delay: number) => ({
   {...reveal(0.16)}
           className="mt-8 max-w-2xl text-base leading-8 text-slate-600 sm:text-lg"
         >
-          Explore moments from exhibitions, industry events, business partnerships and the journey that reflects Hagnous Bioceutical's commitment to quality, innovation and professional excellence.
+       Explore moments from exhibitions, industry events, business partnerships and the journey that reflects Hagnous Bioceutical&apos;s commitment to quality, innovation and professional excellence.
         </motion.p>
 
         {/* Buttons */}

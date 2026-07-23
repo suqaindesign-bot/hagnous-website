@@ -66,19 +66,19 @@ export default function ProductVisual({
 
   return (
     <div
-      role="img"
-      aria-label={`${product.name} product presentation`}
-      className={`relative h-full w-full overflow-hidden bg-gradient-to-br ${theme.stage} ${className}`}
-    >
+  role="img"
+  aria-label={`${product.name} product presentation`}
+  className={`pointer-events-none relative h-full w-full overflow-hidden bg-gradient-to-br ${theme.stage} ${className}`}
+>
       {hasImage ? (
         <Image
-          src={product.image}
-          alt={product.name}
-          fill
-          priority={priority}
-          sizes={sizes}
-          className="object-cover transition-transform duration-500 group-hover:scale-105"
-        />
+  src={product.image}
+  alt={product.name}
+  fill
+  priority={priority}
+  sizes={sizes}
+  className="pointer-events-none object-cover transition-transform duration-500 group-hover:scale-105"
+/>
       ) : (
         <div
           aria-hidden="true"

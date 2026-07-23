@@ -89,14 +89,14 @@ export default function ProductGrid({
 
         {visibleProducts.length > 0 ? (
           <>
-            <div className="mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
+            <div className="relative z-50 mt-8 grid gap-5 md:grid-cols-2 xl:grid-cols-3">
               {visibleProducts.map((product) => (
                 <ProductCard key={product.id} product={product} onQuickView={setQuickViewProduct} />
               ))}
             </div>
 
             {visibleCount < filteredProducts.length && (
-              <div className="mt-10 flex justify-center">
+            <div className="relative z-50 mt-10 flex justify-center">
                 <button
                   type="button"
                   onClick={() => setVisibleCount((count) => count + 9)}

@@ -29,7 +29,6 @@ export default function LogoFlight({
 
   useEffect(() => {
     if (!isExiting || reducedMotion) {
-      setFlight(null);
       return;
     }
 
@@ -73,8 +72,6 @@ export default function LogoFlight({
 
       source.style.visibility = "";
       target.style.visibility = "";
-
-      setFlight(null);
     };
   }, [isExiting, reducedMotion]);
 
